@@ -10,4 +10,5 @@ Orientation, safety, and how-to guides for Street Ministry outreach teams.
 
 * [Engaging With Street Friends](engaging-with-street-friends.md) — How to have a conversation with our street friends.
 * [Route Leader Checklist](route-leader-checklist.md) — Team Shepherding Guidelines
+* [Serve Staff & Leadership Roles](serve-staff-leadership-roles.md) — Overview of Street Ministry leadership opportunities, Send Team restructuring, and how to step into a new role.
 * [Volunteer Orientation & Safety Briefing](volunteer-guide.md) — Christlike posture, personal safety and boundaries, food handling, de-escalation, and team debrief. Required reading before your first outreach.

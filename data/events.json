@@ -14,5 +14,49 @@
     "location": "40650 Encyclopedia Cir, Fremont, CA 94538",
     "notes": "Meet in rear of building.",
     "skip_dates": []
+  },
+  {
+    "id": "ev-a6dd3a",
+    "title": "Bags of Love Assembly",
+    "recurrence": "once",
+    "start_date": "2026-12-06",
+    "end_date": "",
+    "weekdays": [],
+    "monthly_weeks": [],
+    "time": "1pm-3:30pm",
+    "city": "Fremont",
+    "location": "Resonate Church (Kid's Activity Room)",
+    "notes": "",
+    "skip_dates": []
+  },
+  {
+    "id": "ev-8eeb50",
+    "title": "Bags of Love Distribution",
+    "recurrence": "weekly",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-15",
+    "weekdays": [
+      1
+    ],
+    "monthly_weeks": [],
+    "time": "6pm - 9pm",
+    "city": "Fremont",
+    "location": "Resonate Church (Rear) For Route Delivery",
+    "notes": "",
+    "skip_dates": []
+  },
+  {
+    "id": "ev-b02d2c",
+    "title": "Prayer Blanket Assembly",
+    "recurrence": "once",
+    "start_date": "2026-12-12",
+    "end_date": "",
+    "weekdays": [],
+    "monthly_weeks": [],
+    "time": "10am - 12:30pm",
+    "city": "Fremont",
+    "location": "Resonate Church (Kids Activity Room)",
+    "notes": "",
+    "skip_dates": []
   }
 ]

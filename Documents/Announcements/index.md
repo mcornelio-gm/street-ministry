@@ -9,5 +9,6 @@ title: Street Ministry Announcements Archive
 Official announcements, supply drives, and operational schedule updates for the Resonate Church Street Ministry team.
 
 * [Welcome to Resonate Church Street Ministry](2026-11-11-welcome-to-resonate-church-street-ministry.md) — November 11, 2026
+* [Route Leader Information for December 2026](2026-11-29-route-leader-information-for-december-2026.md) — November 29, 2026
 * [Plan For Nov 24, 2026](2026-11-20-plan-for-nov-24-2026.md) — November 20, 2026
 * [December Outreach and New Volunteers](2026-11-12-december-outreach-and-new-volunteers.md) — November 12, 2026
